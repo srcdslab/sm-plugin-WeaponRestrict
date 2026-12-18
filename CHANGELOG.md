@@ -1,5 +1,11 @@
 ## Release Notes
 
+## [4.2.2-srcdslab]
+
+### Changed
+
+- CI: releases go through the shared `srcdslab/ci-workflows` release workflow (the old tag job could leave the `latest` release missing or broken), and the plugin is also built with the newest SourceMod snapshot.
+
 ## [4.2.1-srcdslab]
 
 First srcdslab release, based on upstream Weapon Restrict 4.2.0 by Dr!fter
