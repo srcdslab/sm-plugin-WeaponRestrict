@@ -18,7 +18,7 @@
 #include <adminmenu>
 #endif
 
-#define PLUGIN_VERSION "4.2.2-srcdslab"
+#define PLUGIN_VERSION "4.2.3-srcdslab"
 #define ADMINCOMMANDTAG "\x01[\x04SM\x01]\x04 "
 #define MAXWEAPONGROUPS 7
 
